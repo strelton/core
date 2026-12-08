@@ -1,0 +1,30 @@
+name: publish
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  nuget:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Pack
+        run: dotnet pack nuget/Strelton.csproj -c Release -o out
+
+      - name: NuGet login (OIDC to temporary key)
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: strelton
+
+      - name: Push
+        run: dotnet nuget push "out/*.nupkg" --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json

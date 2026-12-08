@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <PackageId>strelton</PackageId>
+    <Version>0.0.1</Version>
+    <Authors>Strelton</Authors>
+    <Description>Error tracking and application monitoring.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://strelton.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/strelton/core</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>monitoring;error-tracking;observability</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

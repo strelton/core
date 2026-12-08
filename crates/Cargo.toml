@@ -1,0 +1,16 @@
+[package]
+name = "strelton"
+version = "0.0.1"
+edition = "2021"
+rust-version = "1.70"
+description = "Placeholder release. Error tracking and application monitoring."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/strelton/core"
+homepage = "https://strelton.com"
+documentation = "https://docs.rs/strelton"
+keywords = ["monitoring", "error-tracking", "observability"]
+categories = ["development-tools::debugging"]
+exclude = ["target"]
+
+[dependencies]

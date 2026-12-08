@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strelton"
+version = "0.0.2"
+description = "Placeholder release. Error tracking and application monitoring."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["monitoring", "error-tracking", "observability"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://strelton.com"
+Repository = "https://github.com/strelton/core"
+
+[tool.setuptools.package-data]
+strelton = ["py.typed"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

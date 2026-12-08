@@ -1,0 +1,12 @@
+node_modules/
+target/
+dist/
+build/
+bin/
+obj/
+*.egg-info/
+__pycache__/
+*.gem
+*.whl
+*.nupkg
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "name": "@strelton/strelton",
+  "version": "0.0.1",
+  "description": "Error tracking and application monitoring.",
+  "license": "MIT",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "monitoring",
+    "error-tracking",
+    "observability"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strelton/core.git"
+  },
+  "homepage": "https://strelton.com",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

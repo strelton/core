@@ -1,0 +1,19 @@
+{
+    "name": "strelton/strelton",
+    "description": "Error tracking and application monitoring.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://strelton.com",
+    "support": {
+        "issues": "https://github.com/strelton/core/issues",
+        "source": "https://github.com/strelton/core"
+    },
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Strelton\\": "php/src/"
+        }
+    }
+}
